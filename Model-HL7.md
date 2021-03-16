@@ -1,1 +1,1 @@
-Welcome to the HL7-Wiki wiki!
+Questa e la **_documentazione generale_** pubblica
